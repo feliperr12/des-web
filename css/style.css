@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+body{
+    height: 100vh;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 10%;
+    margin-left: 10%;
+    margin-top: 5%;
+}
+header h1{
+    font-size: 34px;
+    font-family: "Josefin Sans", sans-serif;
+    color: #0D0E43;
+
+}
+header .nav-bar{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+header .nav-bar a{
+    text-decoration: none;
+    font-size:16px ;
+    color: #0D0E43;
+    font-family: "Lato", sans-serif;
+}
+main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #F2F0FF;
+   padding-right: 10%;
+    padding-left: 10%;
+    margin-top: 20px;
+    
+    
+   
+    
+}
+main .texto-principal{
+    display: flex;
+    margin-right: 100px;
+    flex-direction: column;
+    
+   
+}
+.texto-principal h3{
+    color: #FB2E86;
+    font-family: "Lato", sans-serif;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+.texto-principal h2{
+    font-size: 53px;
+    font-family: "Josefin Sans", sans-serif;
+    margin-bottom: 15px;
+}
+.texto-principal p{
+    font-size: 16px;
+    color: #8A8FB9;
+    font-family: "Lato", sans-serif;
+    margin-bottom: 50px;
+
+}
+.texto-principal button{
+    width: 163px;
+    height: 50px;
+    border: none;
+    color: white;
+    background-color: #FB2E86;
+    font-size: 17px;
+}
+.primeiro h2{
+    text-align: center;
+    font-size: 42px;
+    color: #1A0B5B;
+    font-family: "Josefin Sans", sans-serif;
+    margin-bottom: 7%;
+}
+.produto1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 5%;
+    
+}
+.produto2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    
+}
+.segundo{
+    background-image: url(/img/Group\ 162.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+.segundo button{
+    
+        width: 163px;
+        height: 50px;
+        border: none;
+        color: white;
+        background-color: #FB2E86;
+        font-size: 17px;
+}
+.segundo h2{
+    font-size: 35px;
+    color: #151875;
+    font-family: "Josefin Sans", sans-serif;
+    margin-bottom: 5%;
+    text-align: center;
+    width: 45%;
+    line-height: 50px;
+
+}
+footer{
+    background-color: #EEEFFB;
+    display: flex;
+   
+    justify-content: space-between;
+    padding-left: 15%;
+    padding-right: 15%;
+    padding-top: 10%;
+    padding-bottom: 10%;
+
+}
+.esquerda h2{
+    font-size: 38px;
+    font-family: "Josefin Sans", sans-serif;
+    margin-bottom: 10px;
+
+}
+.esquerda p{
+    font-size: 16px;
+    color: #8A8FB9;
+    font-family: "Lato", sans-serif;
+    margin-bottom: 5px;
+
+}
+.direita h3{
+    font-size: 22px;
+    font-family: "Josefin Sans", sans-serif;
+    margin-bottom: 30px;
+
+
+}
+.direita p{
+    font-size: 16px;
+    color: #8A8FB9;
+    font-family: "Lato", sans-serif;
+    margin-bottom: 16px;
+
+
+}
+@media (max-width: 1024px) {
+    main {
+        flex-direction: column;
+        text-align: center;
+    }
+    main img {
+        width: 80%;
+    }
+    .texto-principal {
+        margin: 0;
+        align-items: center;
+    }
+    .texto-principal h2 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    header .nav-bar {
+        justify-content: center;
+        gap: 15px;
+    }
+    .primeiro h2 {
+        font-size: 32px;
+    }
+    .segundo h2 {
+        font-size: 28px;
+        line-height: 36px;
+        width: 100%;
+    }
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 28px;
+    }
+    header .nav-bar a {
+        font-size: 14px;
+    }
+    .texto-principal h2 {
+        font-size: 28px;
+    }
+    .texto-principal p {
+        font-size: 14px;
+    }
+    .texto-principal button, 
+    .segundo button {
+        width: 140px;
+        height: 45px;
+        font-size: 15px;
+    }
+    .primeiro h2 {
+        font-size: 26px;
+    }
+}
